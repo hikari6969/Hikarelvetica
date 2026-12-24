@@ -1,4 +1,4 @@
-Copyright 2021-2026 hikari6969 (https://github.com/hikari6969/Kuala-Gothic), with Reserved Font Name 'Hikarelvetica'. 
+Copyright 2021-2026 hikari6969 (https://github.com/hikari6969/Hikarelvetica), with Reserved Font Name 'Hikarelvetica'. 
 Copyright 2020 The Core 35 Font Project Authors (https://github.com/twardoch/urw-core35-fonts)
 Copyright 2017 The Noto Project Authors (https://github.com/notofonts/noto-cjk)
 Copyright (c) 2021, Kil Hyung-jin (https://github.com/orioncactus/pretendard)
